@@ -161,7 +161,8 @@ class ReduceToSingleSentence(AbstractTransform):
         self.word_delimiter = word_delimiter
 
     def process_string(self, s: str):
-        return s
+        """TODO: Implement this function"""
+        pass
 
     def process_list(self, inp: List[str]):
         filtered_inp = [i for i in inp if len(i) >= 1]
