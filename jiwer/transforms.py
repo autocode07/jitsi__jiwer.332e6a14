@@ -266,7 +266,8 @@ class SubstituteRegexes(AbstractTransform):
 
 class ToLowerCase(AbstractTransform):
     def process_string(self, s: str):
-        return s.lower()
+        """TODO: Implement this function"""
+        return s.strip()
 
 
 class ToUpperCase(AbstractTransform):
