@@ -117,13 +117,10 @@ def wip(
     return measures["wip"]
 
 
-def wil(
-    truth: Union[str, List[str]],
-    hypothesis: Union[str, List[str]],
-    truth_transform: Union[tr.Compose, tr.AbstractTransform] = wer_default,
-    hypothesis_transform: Union[tr.Compose, tr.AbstractTransform] = wer_default,
-    **kwargs
-) -> float:
+def wil(truth: Union[str, List[str]], hypothesis: Union[str, List[str]],
+    truth_transform: Union[tr.Compose, tr.AbstractTransform]=wer_default,
+    hypothesis_transform: Union[tr.Compose, tr.AbstractTransform]=
+    wer_default, **kwargs) ->float:
     """
     Calculate Word Information Lost (WIL) between a set of ground-truth sentences
     and a set of hypothesis sentences.
@@ -132,10 +129,8 @@ def wil(
 
     :return: WIL as a floating point number
     """
-    measures = compute_measures(
-        truth, hypothesis, truth_transform, hypothesis_transform, **kwargs
-    )
-    return measures["wil"]
+    """TODO: Implement this function"""
+    pass
 
 
 def compute_measures(

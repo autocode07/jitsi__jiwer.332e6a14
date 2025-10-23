@@ -92,7 +92,8 @@ class BaseRemoveTransform(AbstractTransform):
         return s
 
     def process_list(self, inp: List[str]):
-        return [self.process_string(s) for s in inp]
+        """TODO: Implement this function"""
+        pass
 
 
 class ReduceToListOfListOfWords(AbstractTransform):
@@ -134,17 +135,17 @@ class ReduceToListOfListOfChars(AbstractTransform):
         return [[w for w in s]]
 
     def process_list(self, inp: List[str]):
+
+        return sentence_collection
+
+        if len(sentence_collection) == 0:
+            return [[]]
         sentence_collection = []
 
         for sentence in inp:
             list_of_words = self.process_string(sentence)[0]
 
             sentence_collection.append(list_of_words)
-
-        if len(sentence_collection) == 0:
-            return [[]]
-
-        return sentence_collection
 
 
 class ReduceToSingleSentence(AbstractTransform):
@@ -266,7 +267,8 @@ class SubstituteRegexes(AbstractTransform):
 
 class ToLowerCase(AbstractTransform):
     def process_string(self, s: str):
-        return s.lower()
+        """TODO: Implement this function"""
+        pass
 
 
 class ToUpperCase(AbstractTransform):
