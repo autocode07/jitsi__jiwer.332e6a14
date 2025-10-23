@@ -213,10 +213,13 @@ class Strip(AbstractTransform):
 
 
 class RemoveEmptyStrings(AbstractTransform):
+
     def process_string(self, s: str):
-        return s.strip()
+        """TODO: Implement this function"""
+        return s
 
     def process_list(self, inp: List[str]):
+        """TODO: Implement this function"""
         return [s for s in inp if self.process_string(s) != ""]
 
 
