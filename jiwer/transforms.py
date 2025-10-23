@@ -134,12 +134,12 @@ class ReduceToListOfListOfChars(AbstractTransform):
         return [[w for w in s]]
 
     def process_list(self, inp: List[str]):
+        """TODO: Implement this function"""
         sentence_collection = []
 
         for sentence in inp:
-            list_of_words = self.process_string(sentence)[0]
-
-            sentence_collection.append(list_of_words)
+            list_of_chars = self.process_string(sentence)[0]
+            sentence_collection.append(list_of_chars)
 
         if len(sentence_collection) == 0:
             return [[]]
